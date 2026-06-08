@@ -1,0 +1,277 @@
+body{
+  font-family:"roboto","Montserrat";
+  margin:0;
+  background-color: #000;
+  color:#fff;
+  overflow:hidden;
+}
+.nav-option{
+  color:white;
+  line-height:2.5 rem;
+  padding-left:20px;
+  opacity:0.7;
+  display:inline-block;
+}
+.main{
+  display:flex;
+  height:100vh;
+  padding:0.5rem;
+}
+.sidebar{
+ background-color:black;
+ width:340px;
+ border-radius:1rem;  
+ padding: 10px;
+ margin-right:2px;
+}
+.main-content{
+  background-color:#121212;
+  flex:1;
+  border-radius:1rem;
+  overflow:auto;
+  padding: ;
+}
+.music-player{
+  background-color: #000;
+  position:fixed;
+  bottom:0px;
+  width:100%;
+  height:72px;
+
+}
+a{
+  text-decoration: none;
+  color:white;
+}
+.nav{
+  background-color:#121212;
+  border-radius:1rem;
+  flex-direction:coloumn;
+  justify-content: center;
+  height:79px;
+  width:340px;
+  padding-left:1px;
+  padding-top:18px;
+  padding:0.5 rem,0.75 rem;
+
+}
+.nav-option1{
+  padding-top: 10px;
+  padding-left:20px;
+  opacity:0.7;
+}
+.nav-option:hover{
+  opacity:1
+}
+.nav-option1:hover{
+  opacity:1;
+  
+}
+.library{
+  background-color: #121212;
+  height:79px;
+  margin-top: 0.5rem;
+  border-radius: 1rem;
+  height:100%;
+  padding-left:10;
+  
+}
+.option{
+  display:flex;
+  justify-content:space-between;
+  align-item:center;
+}
+.icons{
+  display:flex;
+  gap:10px;
+  opacity: 0.7;
+  margin-left: 1rem;
+  margin-top: 5px;
+}
+.library-icon{
+  height:25px;
+  padding-top: 10px;
+  font-size:1.25rem ;
+}
+.library-icon{
+  height:1.25rem;
+  width:1.25rem;
+}
+.icons:hover{
+  opacity: 1;
+}
+.box{
+  height: 140px;
+  background-color:#232322;
+  height:8rem;
+  border-radius:10px;
+  margin: 0.25rem 0 0.5rem 0;
+  padding: 1rem 0.25rem;
+  margin-top: 1.25rem;
+}
+.box-p1{
+  font-size:1rem;
+  font-weight: 500;
+}
+.box-p2{
+  font-size:0.75rem;
+  opacity: 0.9;
+}
+.badge{
+  background-color: white;
+  border:none;
+  margin-top: 0.5rem;
+  padding: 0.25rem 1 rem;
+  font-weight: 700;
+  border-radius: 100px;
+  height:2rem;
+  width:fit-content;
+}
+.dark-badge{
+  background-color: #000;
+  color:#fff;
+}
+.sticky-nav{
+  position:sticky;
+  top:0;
+  background-color: #121212;
+  display:flex;
+  justify-content: space-between;
+  padding: 1rem  0  1rem 0 ;
+  z-index: 10;
+
+
+}
+.sticky-nav-icons{
+  font-size: 2rem;
+  margin-left: 0.75rem;
+}
+.sticky-nav-option{
+  display:flex;
+  justify-content: center;
+  align-content: center;
+  margin-left:0.5rem;
+}
+.sticky-nav-option button{
+  margin-right: 1rem;
+}
+.fa-solid fa-download{
+  margin-right: 5px;
+}
+/* @media(max-width:1000px){ */
+  /* .hide{ */
+    /* display:none; */
+  /* } */
+  
+/* } */
+.cards{
+  background-color: #232322;
+  width:260px;
+  margin-left:10px;
+  border-radius: 0.5rem;
+  margin-top: 10px;
+}
+.cards-container{
+  display:flex;
+  margin-left: 1rem;
+  padding-right: 30px;
+  /* flex-wrap: wrap; */
+}
+.cards-img{
+  width: 260px;
+  padding-left: 0%;
+  height: 260px;
+  padding-top: 10px;
+  border-radius: 0.5rem;
+
+}
+.card-title{
+  font-weight: 600;
+}
+.card-info{
+  font-size:1rem;
+  opacity:0.8;
+  
+}
+.footer{
+  height:300px;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+}
+.line{
+  width:90%;
+  height: 50%;
+  border-top: 1px solid white;
+  opacity:0.4;
+}
+.music-player{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+}
+.album{
+  width:25%;
+  
+  
+
+}
+.player{
+  width:50%;
+  
+  
+  
+
+  
+}
+.control{
+  width:25%;
+
+
+
+  
+}
+.player-control-icon{
+  height:1rem;
+  margin-right: 0.7rem;
+  opacity: 0.7;
+  justify-content: center;
+  padding-left: 40px;
+  padding-bottom: 3px;
+  
+}
+.player-control-icon:hover{
+  opacity:1;
+}
+.player-controls{
+  padding-top: 10px;
+  justify-content: space-between;
+  align-items: center;
+
+
+}
+.playback-bar{
+  display: flex;
+  justify-content: center;
+  align-items:center;
+
+}
+.progress-bar{
+  width:70%;
+  appearance:none;
+  background-color:transparent;
+  cursor:pointer;
+}
+.progress-bar::-webkit-slider-runnable-track{
+  background-color: #ddd;
+  border-radius: 100px;
+  height:0.2rem;
+}
+.progress-bar::-webkit-slider-thumb{
+  appearance: none;
+  height:1rem;
+  width:1rem;
+  background-color: #1bd768;
+  margin-top: -6px;
+  border-radius: 50%;
+}
